@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=!
+    , initial-scale=1.0">
+    <title>Vente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+    <h1>Nos voitures</h1>
+   </header>
+   <nav>
+        <a href="index.html">Acceuil</a>
+        <a href="about.html">A propos</a>
+        <a href="shop.html">Vente</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button onclick="voirPanier()">Voir panier</button>
+    <section class="cars">
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+            <h3>Toyota Corolla</h3>
+            <p>5 000 000 FCFA</p>
+            <button onclick="ajouterAuPanier('Toyota Corolla')">Ajouter au panier</button>
+        </div>
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a">
+            <h3>Mercedes Benz</h3>
+            <p>15 000 000 FCFA</p>
+            <button onclick="ajouterAuPanier('Mercedes Benz')">Ajouter au panier</button>
+        </div>
+        <div class="car">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763">
+            <h3>BMW X5</h3>
+            <p>20 000 000 FCFA</p>
+            <button onclick="ajouterAuPanier('BMW X5')">Ajouter au panier</button>
+        </div>
+    </section> 
+    <script>
+        let panier = [];
+
+        function ajouterAuPanier(nom){
+            panier .push(nom);
+            alert(nom + " ajouté au panier");
+        }
+
+        function voirPanier() {
+            alert("Panier : " + panier .join(","));
+        }
+    </script>
+    <footer>
+        <p>&copy;  2026 Car Shop</p>
+    </footer>
+</body>
+</html>
